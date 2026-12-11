@@ -9,7 +9,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 class CartPrefs {
   CartPrefs._();
 
-  // Offer-flow keys.
+
   static const _kIsOfferFlow = 'is_offer_flow';
   static const _kOfferId = 'offer_id';
   static const _kOfferCoupon = 'offer_coupon';
